@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python main.py --task \"帮我计算 \\(23 + 45\\) * 2 - 10 的结果\")",
+      "Bash(PYTHONIOENCODING=utf-8 python main.py --task \"帮我计算 \\(23 + 45\\) * 2 - 10 的结果\")",
+      "Bash(PYTHONIOENCODING=utf-8 python main.py --demo)",
+      "Bash(PYTHONIOENCODING=utf-8 python fibonacci.py)"
+    ]
+  }
+}
